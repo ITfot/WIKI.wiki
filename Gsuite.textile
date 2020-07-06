@@ -1,8 +1,0 @@
-User: IT
-Email: it@fotllc.com
-Password: Demo0001!
-
-User: HR VA
-Email: hr-va@fotllc.com
-Password: Demo0001!*
-
